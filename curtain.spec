@@ -8,6 +8,11 @@ Url:		https://code.google.com/p/ardesia
 Source:		http://ardesia.googlecode.com/files/%{name}-%{version}.tar.gz
 Patch0:		curtain-desktop-file.patch
 Patch1:		curtain-0.3-gtk3tests.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	desktop-file-utils
 BuildRequires:	intltool
 BuildRequires:	libtool
