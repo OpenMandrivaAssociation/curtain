@@ -1,7 +1,7 @@
 Summary:	Show a movable and resizable curtain on the desktop screen
 Name:		curtain
 Version:	0.3
-Release:	4
+Release:	5
 License:	GPLv3+
 Group:		Education
 Url:		https://code.google.com/p/ardesia
@@ -39,8 +39,8 @@ This program has been implemented for educational purposes.
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p1 -b .gtk3tests
+%patch 0 -p0
+%patch 1 -p1 -b .gtk3tests
 
 %build
 autoreconf -fi
